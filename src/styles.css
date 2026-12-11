@@ -3,7 +3,7 @@
 :root { color: #161312; background: #f4f0e9; font-family: Manrope, sans-serif; font-synthesis: none; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0.0; }
+body { margin: 0; }
 button, a { font: inherit; }
 button { cursor: pointer; }
 .site-header { display: none; }
